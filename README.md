@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/1929-concatenation-of-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2301-match-substring-after-replacement](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2301-match-substring-after-replacement) |
+| [3483-unique-3-digit-even-numbers](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/3483-unique-3-digit-even-numbers) |
 ## Hash Table
 |  |
 | ------- |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0706-design-hashmap) |
 | [2301-match-substring-after-replacement](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2301-match-substring-after-replacement) |
+| [3483-unique-3-digit-even-numbers](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/3483-unique-3-digit-even-numbers) |
 ## String
 |  |
 | ------- |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0509-fibonacci-number) |
+| [3483-unique-3-digit-even-numbers](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/3483-unique-3-digit-even-numbers) |
 ## Two Pointers
 |  |
 | ------- |
@@ -290,4 +293,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0881-boats-to-save-people) |
+## Enumeration
+|  |
+| ------- |
+| [3483-unique-3-digit-even-numbers](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/3483-unique-3-digit-even-numbers) |
 <!---LeetCode Topics End-->
