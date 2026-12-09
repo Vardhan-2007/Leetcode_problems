@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0015-3sum) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0169-majority-element](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0191-number-of-1-bits) |
 | [0347-top-k-frequent-elements](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0347-top-k-frequent-elements) |
