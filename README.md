@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0912-sort-an-array) |
 | [1929-concatenation-of-array](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/1929-concatenation-of-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2295-replace-elements-in-an-array](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2301-match-substring-after-replacement) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/3483-unique-3-digit-even-numbers) |
 ## Hash Table
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0706-design-hashmap) |
+| [2295-replace-elements-in-an-array](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2301-match-substring-after-replacement) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/3483-unique-3-digit-even-numbers) |
 ## String
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/1929-concatenation-of-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2295-replace-elements-in-an-array) |
 ## Binary Search
 |  |
 | ------- |
