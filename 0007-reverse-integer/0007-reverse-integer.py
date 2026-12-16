@@ -3,19 +3,15 @@ class Solution:
         if x == 0:
             return 0
 
-        is_negative = x < 0
-        if is_negative:
-            x = -x
-
-        s = ""
-        while x != 0:
-            d = x % 10
-            s += str(d)
-            x //= 10
-
-        # Compare against 32-bit string limits before calling int()
-        limit = "2147483648" if is_negative else "2147483647"
-        if len(s) > len(limit) or (len(s) == len(limit) and s > limit):
+        is_neg = x < 0
+        # Reverse digits via string slicing and drop leading zeros
+        rev_str = (str(-x) if is_neg else str(x))[::-1].lstrip("0")
+        if not rev_str:
             return 0
 
-        return -int(s) if is_negative else int(s)
+        limit = "2147483648" if is_neg else "2147483647"
+        if len(rev_str) > len(limit) or (len(rev_str) == len(limit) and rev_str > limit):
+            return 0
+
+        val = int(rev_str)
+        return -val if is_neg else val
