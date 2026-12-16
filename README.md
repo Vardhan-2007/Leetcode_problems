@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/1276-number-of-burgers-with-no-waste-of-ingredients) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2235-add-two-integers) |
+| [2469-convert-the-temperature](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2469-convert-the-temperature) |
 | [2525-categorize-box-according-to-criteria](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2525-categorize-box-according-to-criteria) |
 | [2651-calculate-delayed-arrival-time](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2651-calculate-delayed-arrival-time) |
 ## Bit Manipulation
