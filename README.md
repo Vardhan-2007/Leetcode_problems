@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2469-convert-the-temperature](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2469-convert-the-temperature) |
 | [2525-categorize-box-according-to-criteria](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2525-categorize-box-according-to-criteria) |
 | [2651-calculate-delayed-arrival-time](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2651-calculate-delayed-arrival-time) |
+| [2894-divisible-and-non-divisible-sums-difference](https://github.com/Vardhan-2007/Leetcode_problems/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 ## Bit Manipulation
 |  |
 | ------- |
